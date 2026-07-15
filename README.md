@@ -38,32 +38,10 @@ A modern Role-Based School Management System built with React, Vite, and Tailwin
 
 ---
 
-## 📂 Project Architecture
-
-Role-Based Architecture
-
-Admin
-├── Manage Teachers
-├── Manage Students
-├── Manage Courses
-├── Assign Courses
-
-Teacher
-├── Dashboard
-├── Assigned Courses
-├── Students
-
-Student
-├── Dashboard
-├── Enroll Courses
-├── My Courses
-
----
-
 ## 🚀 Getting Started
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/farheenayy33/SoftSuite-Task3-EduTrack.git
 
 cd project-folder
 
@@ -73,7 +51,7 @@ npm run dev
 👩‍💻 Author
 
 
-<p align='center' >**Farheen Laraib**</p>
+Farheen Laraib
 
 Software Engineering Student
 
